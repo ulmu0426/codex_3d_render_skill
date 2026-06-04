@@ -1,0 +1,7 @@
+interface:
+  display_name: "3D Game Asset Production"
+  short_description: "Orchestrate Unity/Unreal 3D asset production"
+  default_prompt: "Use $3d-game-asset-production to turn this character or object idea into a Unity/Unreal-ready 3D asset production plan."
+
+policy:
+  allow_implicit_invocation: true
